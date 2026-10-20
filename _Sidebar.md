@@ -7,3 +7,4 @@
 - [Contributing and community](Contributing)
 - [Roadmap and release gates](Roadmap)
 - [Validation evidence](Validation)
+- [Versions and signed releases](Versioning)
